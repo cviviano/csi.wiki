@@ -1,4 +1,5 @@
-<img src="https://ew.com/thmb/UUEW_XAOicIEsnMs8Cu9zXgodJg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/gettyimages-724937731-2000-14126826bf2f4f87af3e8100fb78d768.jpg" width="500">
+
+<img width="500" alt="CSI_guy" src="https://github.com/user-attachments/assets/68eb771f-4b19-4473-8fb0-a4bc7b85a955" />
 
 ## Getting Setup
 * System requirements
