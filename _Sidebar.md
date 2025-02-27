@@ -1,4 +1,5 @@
-## [Home](https://github.com/cviviano/csi/wiki)
+# [Home](https://github.com/cviviano/csi/wiki)
+# [CSI Guide](https://github.com/cviviano/csi/wiki/CSI-Guide)
 ## Getting Setup
 * System requirements
 * Cloning the Github repository
