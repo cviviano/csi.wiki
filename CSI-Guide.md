@@ -1,4 +1,4 @@
-Getting Setup 
+## Getting Setup 
 * System requirements
 * Cloning the Github repository
 * Running CSI in IDL
@@ -6,7 +6,7 @@ Getting Setup
 
 ***
 
-Using the CSI application
+## Using the CSI application
 * Startup
 * File selection
 * Browse Images
@@ -20,7 +20,7 @@ Using the CSI application
 
 ***
 
-Working with CSI output
+## Working with CSI output
 * Extracting spectra from your saved CSI .csv file
 * Importing your .csv file into JMARS
 * Importing your .csv file into ArcGIS
