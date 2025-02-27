@@ -8,7 +8,7 @@
 * Using the CSI application
 ## Startup
 * File selection
-* Browse Images
+* [Browse Images](https://github.com/cviviano/csi/wiki/Browse-Images)
 * Stretching custom parameter combinations
 * Ratioing spectra
 * 1-micron offset
