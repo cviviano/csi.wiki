@@ -14,7 +14,6 @@
 * [Comparing Laboratory and MICA spectra](https://github.com/cviviano/csi/wiki/Comparing-Laboratory-and-MICA-spectra)
 * [Extracting, restoring, and deleting CSI locations](https://github.com/cviviano/csi/wiki/Extracting,-restoring,-and-deleting-CSI-locations)
 * [Saving out CSI .csv files](https://github.com/cviviano/csi/wiki/Saving-out-CSI-.csv-files)
-* Restoring saved CSI .csv files in a new CSI session
 ## Working with CSI output
 * Extracting spectra from your saved CSI .csv file
 * Importing your .csv file into JMARS
