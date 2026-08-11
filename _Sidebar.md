@@ -11,7 +11,7 @@
 * [Stretching custom parameter combinations](https://github.com/cviviano/csi/wiki/Stretching-custom-parameter-combinations)
 * [Ratioing spectra](https://github.com/cviviano/csi/wiki/Ratioing-spectra)
 * [1-micron offset correction](https://github.com/cviviano/csi/wiki/1%E2%80%90micron-offset-correction)
-* Comparing laboratory and MICA spectra
+* [Comparing Laboratory and MICA spectra](https://github.com/cviviano/csi/wiki/Comparing-Laboratory-and-MICA-spectra)
 * Extracting out locations, restoring locations, deleting locations
 * Saving out CSI .csv file
 * Restoring saved CSI .csv files in a new CSI session
