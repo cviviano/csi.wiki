@@ -19,7 +19,6 @@
 * Comparing laboratory and MICA spectra
 * Extracting out locations, restoring locations, deleting locations
 * Saving out CSI .csv file
-* Restoring saved CSI .csv files in a new CSI session
 
 ***
 
