@@ -8,7 +8,7 @@
 ## Startup
 * [File Selection](https://github.com/cviviano/csi/wiki/File-selection)
 * [Browse Images](https://github.com/cviviano/csi/wiki/Browse-Images)
-* Stretching custom parameter combinations
+* [Stretching custom parameter combinations](https://github.com/cviviano/csi/wiki/Stretching-custom-parameter-combinations)
 * Ratioing spectra
 * 1-micron offset
 * Comparing laboratory and MICA spectra
