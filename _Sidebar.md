@@ -16,5 +16,5 @@
 * [Saving out CSI .csv files](https://github.com/cviviano/csi/wiki/Saving-out-CSI-.csv-files)
 ## Working with CSI output
 * Extracting spectra from your saved CSI .csv file
-* Importing your .csv file into JMARS
+* [Importing your .csv file into JMARS](https://github.com/cviviano/csi/wiki/Importing-your-.csv-file-into-JMARS)
 * Importing your .csv file into ArcGIS
