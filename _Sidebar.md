@@ -1,7 +1,7 @@
 # [Home](https://github.com/cviviano/csi/wiki)
 # [CSI Guide](https://github.com/cviviano/csi/wiki/CSI-Guide)
 ## Getting Setup
-* System requirements
+* [System Requirements](https://github.com/cviviano/csi/wiki/System-requirements)
 * Cloning the Github repository
 * Running CSI in IDL
 * Running CSI from the IDL VM
