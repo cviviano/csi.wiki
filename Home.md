@@ -7,4 +7,4 @@ Follow our User Guide, [HERE](https://github.com/cviviano/csi/wiki/CSI-Guide).
 ## Citation
 If you use CSI in research, please cite the archived software release:
 
-Viviano, C. E., & Seelos, F. P. (2026). CSI: CRISM Spectral Interrogator (Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.21892952
+`Viviano, C. E., & Seelos, F. P. (2026). CSI: CRISM Spectral Interrogator (Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.21892952`
