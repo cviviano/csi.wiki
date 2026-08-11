@@ -3,7 +3,7 @@
 ## Getting Setup
 * [System Requirements](https://github.com/cviviano/csi/wiki/System-requirements)
 * [Cloning the Github repository](https://github.com/cviviano/csi/wiki/Cloning-the-Github-repository)
-* Running CSI in IDL
+* [Running CSI in IDL](https://github.com/cviviano/csi/wiki/Running-CSI-in-IDL)
 * Running CSI from the IDL VM
 * Using the CSI application
 ## Startup
