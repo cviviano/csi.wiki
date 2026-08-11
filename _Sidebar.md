@@ -6,7 +6,7 @@
 * [Running CSI in IDL](https://github.com/cviviano/csi/wiki/Running-CSI-in-IDL)
 * Running CSI from the IDL VM
 ## Startup
-* File selection
+* [File Selection](https://github.com/cviviano/csi/wiki/File-selection)
 * [Browse Images](https://github.com/cviviano/csi/wiki/Browse-Images)
 * Stretching custom parameter combinations
 * Ratioing spectra
