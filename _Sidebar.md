@@ -12,7 +12,7 @@
 * [Ratioing spectra](https://github.com/cviviano/csi/wiki/Ratioing-spectra)
 * [1-micron offset correction](https://github.com/cviviano/csi/wiki/1%E2%80%90micron-offset-correction)
 * [Comparing Laboratory and MICA spectra](https://github.com/cviviano/csi/wiki/Comparing-Laboratory-and-MICA-spectra)
-* Extracting out locations, restoring locations, deleting locations
+* [Extracting, restoring, and deleting CSI locations](https://github.com/cviviano/csi/wiki/Extracting,-restoring,-and-deleting-CSI-locations)
 * Saving out CSI .csv file
 * Restoring saved CSI .csv files in a new CSI session
 ## Working with CSI output
